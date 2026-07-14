@@ -1,0 +1,1 @@
+This project demonstrates research capability in privacy-aware graph analytics, explainable machine learning, and transparent fraud-risk modeling. It targets applications where sensitive transaction information must be analyzed responsibly.
